@@ -329,6 +329,7 @@
       </div>
       <button class="btn gold" style="width:100%;margin-top:10px;" onclick="confirmSettlement()" id="confirmSettleBtn" disabled>確認結算並存檔</button>
       <div id="settleResult" style="display:none;margin-top:10px;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.7;"></div>
+      <button class="btn ghost" style="width:100%;margin-top:8px;" onclick="writeBackAllMonths()">把「月結歷史」的最終分數回寫到各月份分頁</button>
       <button class="btn ghost" style="width:100%;margin-top:8px;" onclick="exportMonthlyDetail()">匯出本月完整明細（獨立分頁，不依賴此網頁）</button>
     </div>
 
@@ -1839,6 +1840,19 @@ function showSettleResult(ok, html){
   el.style.color = ok ? 'var(--good-text)' : 'var(--bad-text)';
   el.innerHTML = html;
 }
+function wbMsg(w){
+  if(!w) return '';
+  if(!w.ok) return `<br>⚠ 回寫總表失敗：${w.reason||'未知原因'}${w.sheet?`（分頁：${w.sheet}）`:''}`;
+  return `並已把最終分數回寫到分頁「${w.sheet}」的營業稽核分數欄（${w.written} 家）。`;
+}
+async function writeBackAllMonths(){
+  if(!backendConnected()){ showSettleResult(false,'尚未接後端'); return; }
+  showSettleResult(true,'⏳ 回寫中，請稍候…');
+  const r = await postRaw('writeBackAll', {});
+  if(r && r.error_code === 'ADMIN_DENIED'){ lockAdmin(); showSettleResult(false,'🔒 請重新輸入管理員密碼後再按一次'); return; }
+  if(!r || !r.ok){ showSettleResult(false,`⚠ 回寫失敗：${(r&&r.error)||'沒有收到後端回應'}`); return; }
+  showSettleResult(true,'✓ 各月份回寫結果：<br>'+(r.results||[]).map(x=> x.ok ? `${x.month} → 「${x.sheet}」${x.written} 家` : `${x.month} ✗ ${x.reason}`).join('<br>'));
+}
 async function confirmSettlement(){
   if(!backendConnected()){ showSettleResult(false, '尚未接後端，無法存檔'); return; }
   const btn = document.getElementById('confirmSettleBtn');
@@ -1863,7 +1877,7 @@ async function confirmSettlement(){
   const skipped = (r.settlement||[]).length - done;
   const t = new Date();
   const hhmm = String(t.getHours()).padStart(2,'0')+':'+String(t.getMinutes()).padStart(2,'0');
-  showSettleResult(true, `✓ 已完成 ${monthLabel(currentMonth)} 結算（${hhmm}）<br>共 ${done} 家店寫入「月結歷史」，並已同步寫回總表的「營業稽核分數」欄。${skipped?`<br>另有 ${skipped} 家本月沒有巡店紀錄或總表資料，未列入。`:''}`);
+  showSettleResult(true, `✓ 已完成 ${monthLabel(currentMonth)} 結算（${hhmm}）<br>共 ${done} 家店寫入「月結歷史」，${wbMsg(r.writeback)}${skipped?`<br>另有 ${skipped} 家本月沒有巡店紀錄或總表資料，未列入。`:''}`);
   renderSettlementTable(r.settlement);
   btn.disabled = false;
 }

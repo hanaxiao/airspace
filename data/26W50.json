@@ -247,7 +247,7 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 47,
-        "inventory": 295,
+        "inventory": 0,
         "store_sales": {
           "AS17": 3,
           "AS61": 5,
@@ -267,30 +267,7 @@
           "AS10": 1,
           "AS83": 1
         },
-        "store_inventory": {
-          "AS04": 17,
-          "AS10": 11,
-          "AS15": 9,
-          "AS17": 9,
-          "AS34": 10,
-          "AS40": 11,
-          "AS45": 22,
-          "AS57": 30,
-          "AS59": 12,
-          "AS61": 19,
-          "AS66": 10,
-          "AS72": 11,
-          "AS73": 15,
-          "AS83": 9,
-          "AS84": 10,
-          "AS88": 8,
-          "AS89": 12,
-          "AS92": 16,
-          "AS93": 15,
-          "AS96": 14,
-          "AT05": 14,
-          "AT07": 11
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640121030/ccf7c4cf-d23c-41af-a991-2169c49858fc.webp"
       },
       {
@@ -300,7 +277,7 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 136,
-        "inventory": 265,
+        "inventory": 0,
         "store_sales": {
           "AS10": 1,
           "AS17": 5,
@@ -323,30 +300,7 @@
           "AS15": 3,
           "AS73": 1
         },
-        "store_inventory": {
-          "AS04": 19,
-          "AS10": 12,
-          "AS15": 9,
-          "AS17": 9,
-          "AS34": 12,
-          "AS40": 8,
-          "AS45": 10,
-          "AS57": 23,
-          "AS59": 5,
-          "AS61": 20,
-          "AS66": 6,
-          "AS72": 4,
-          "AS73": 21,
-          "AS83": 8,
-          "AS84": 7,
-          "AS88": 12,
-          "AS89": 18,
-          "AS92": 12,
-          "AS93": 8,
-          "AS96": 16,
-          "AT05": 12,
-          "AT07": 14
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640121026/5ae4261c-c936-43d0-8cba-a47b2d126b21.webp"
       },
       {
@@ -356,7 +310,7 @@
         "category": "上衣",
         "grade": "D",
         "total_sales": 29,
-        "inventory": 161,
+        "inventory": 0,
         "store_sales": {
           "AS57": 5,
           "AS61": 2,
@@ -369,18 +323,7 @@
           "AS45": 1,
           "AS72": 2
         },
-        "store_inventory": {
-          "AS04": 7,
-          "AS34": 9,
-          "AS45": 25,
-          "AS57": 31,
-          "AS61": 20,
-          "AS72": 10,
-          "AS73": 15,
-          "AS89": 12,
-          "AS92": 17,
-          "AS96": 15
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640121025/0913b8b9-e49b-4a51-8df5-68ccbbe329d7.webp"
       },
       {
@@ -390,7 +333,7 @@
         "category": "外套",
         "grade": "B",
         "total_sales": 71,
-        "inventory": 323,
+        "inventory": 0,
         "store_sales": {
           "AS40": 6,
           "AS57": 5,
@@ -415,30 +358,7 @@
           "AT05": 2,
           "AT07": 2
         },
-        "store_inventory": {
-          "AS04": 20,
-          "AS10": 17,
-          "AS15": 10,
-          "AS17": 13,
-          "AS34": 8,
-          "AS40": 9,
-          "AS45": 24,
-          "AS57": 29,
-          "AS59": 13,
-          "AS61": 24,
-          "AS66": 10,
-          "AS72": 7,
-          "AS73": 19,
-          "AS83": 9,
-          "AS84": 9,
-          "AS88": 8,
-          "AS89": 10,
-          "AS92": 24,
-          "AS93": 13,
-          "AS96": 13,
-          "AT05": 17,
-          "AT07": 17
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640126005/777d3adb-55f8-4417-b8aa-d7242a041618.webp"
       },
       {
@@ -448,7 +368,7 @@
         "category": "洋裝",
         "grade": "A",
         "total_sales": 46,
-        "inventory": 442,
+        "inventory": 0,
         "store_sales": {
           "AS34": 4,
           "AS40": 2,
@@ -472,30 +392,7 @@
           "AS61": 1,
           "AS83": 1
         },
-        "store_inventory": {
-          "AS04": 23,
-          "AS10": 15,
-          "AS15": 10,
-          "AS17": 17,
-          "AS34": 10,
-          "AS40": 16,
-          "AS45": 37,
-          "AS57": 51,
-          "AS59": 16,
-          "AS61": 32,
-          "AS66": 14,
-          "AS72": 15,
-          "AS73": 22,
-          "AS83": 13,
-          "AS84": 11,
-          "AS88": 12,
-          "AS89": 17,
-          "AS92": 27,
-          "AS93": 19,
-          "AS96": 22,
-          "AT05": 22,
-          "AT07": 21
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640124017/6557213f-ef6e-471f-8214-6ecac1af3705.webp"
       },
       {
@@ -505,7 +402,7 @@
         "category": "洋裝",
         "grade": "B",
         "total_sales": 81,
-        "inventory": 315,
+        "inventory": 0,
         "store_sales": {
           "AS17": 2,
           "AS40": 3,
@@ -530,30 +427,7 @@
           "AS93": 4,
           "AS04": 4
         },
-        "store_inventory": {
-          "AS04": 16,
-          "AS10": 11,
-          "AS15": 9,
-          "AS17": 12,
-          "AS34": 9,
-          "AS40": 11,
-          "AS45": 24,
-          "AS57": 37,
-          "AS59": 10,
-          "AS61": 20,
-          "AS66": 12,
-          "AS72": 11,
-          "AS73": 17,
-          "AS83": 8,
-          "AS84": 6,
-          "AS88": 7,
-          "AS89": 15,
-          "AS92": 19,
-          "AS93": 16,
-          "AS96": 13,
-          "AT05": 16,
-          "AT07": 16
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640124018/b2fae8c1-9f86-446e-8755-838151afd1aa.webp"
       },
       {
@@ -563,7 +437,7 @@
         "category": "針織",
         "grade": "衝",
         "total_sales": 15,
-        "inventory": 275,
+        "inventory": 0,
         "store_sales": {
           "AS04": 1,
           "AS45": 1,
@@ -577,30 +451,7 @@
           "AS40": 1,
           "AS73": 1
         },
-        "store_inventory": {
-          "AS04": 13,
-          "AS10": 12,
-          "AS15": 8,
-          "AS17": 10,
-          "AS34": 8,
-          "AS40": 9,
-          "AS45": 21,
-          "AS57": 27,
-          "AS59": 9,
-          "AS61": 18,
-          "AS66": 10,
-          "AS72": 10,
-          "AS73": 13,
-          "AS83": 7,
-          "AS84": 7,
-          "AS88": 8,
-          "AS89": 14,
-          "AS92": 18,
-          "AS93": 14,
-          "AS96": 12,
-          "AT05": 14,
-          "AT07": 13
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640129029/7e28c91c-57f2-4548-a2a5-48589fe2e86d.webp"
       },
       {
@@ -610,7 +461,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 49,
-        "inventory": 374,
+        "inventory": 0,
         "store_sales": {
           "AS04": 1,
           "AS15": 2,
@@ -632,30 +483,7 @@
           "AS61": 1,
           "AS72": 2
         },
-        "store_inventory": {
-          "AS04": 20,
-          "AS10": 15,
-          "AS15": 10,
-          "AS17": 13,
-          "AS34": 10,
-          "AS40": 12,
-          "AS45": 28,
-          "AS57": 40,
-          "AS59": 15,
-          "AS61": 26,
-          "AS66": 12,
-          "AS72": 13,
-          "AS73": 17,
-          "AS83": 11,
-          "AS84": 11,
-          "AS88": 12,
-          "AS89": 16,
-          "AS92": 23,
-          "AS93": 20,
-          "AS96": 15,
-          "AT05": 15,
-          "AT07": 20
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640129024/5bd1067b-1f7c-4ca2-97ee-eddc5beb6b96.webp"
       },
       {
@@ -665,7 +493,7 @@
         "category": "針織",
         "grade": "D",
         "total_sales": 22,
-        "inventory": 269,
+        "inventory": 0,
         "store_sales": {
           "AS57": 8,
           "AS34": 1,
@@ -676,18 +504,7 @@
           "AS73": 2,
           "AS89": 1
         },
-        "store_inventory": {
-          "AS04": 22,
-          "AS34": 13,
-          "AS45": 41,
-          "AS57": 54,
-          "AS61": 30,
-          "AS72": 17,
-          "AS73": 21,
-          "AS89": 22,
-          "AS92": 27,
-          "AS96": 22
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640129027/3f2e0cd5-db63-40e9-a22a-c8f2d6be4e23.webp"
       },
       {
@@ -697,7 +514,7 @@
         "category": "裙子",
         "grade": "B",
         "total_sales": 72,
-        "inventory": 358,
+        "inventory": 0,
         "store_sales": {
           "AS57": 11,
           "AS66": 6,
@@ -718,30 +535,7 @@
           "AS15": 2,
           "AS40": 2
         },
-        "store_inventory": {
-          "AS04": 17,
-          "AS10": 15,
-          "AS15": 10,
-          "AS17": 13,
-          "AS34": 8,
-          "AS40": 14,
-          "AS45": 31,
-          "AS57": 38,
-          "AS59": 16,
-          "AS61": 23,
-          "AS66": 10,
-          "AS72": 16,
-          "AS73": 16,
-          "AS83": 8,
-          "AS84": 11,
-          "AS88": 11,
-          "AS89": 15,
-          "AS92": 22,
-          "AS93": 17,
-          "AS96": 18,
-          "AT05": 17,
-          "AT07": 12
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640122006/b0b211be-86ae-47ba-8cf1-6820cc8d51c0.webp"
       },
       {
@@ -751,7 +545,7 @@
         "category": "褲裙",
         "grade": "B",
         "total_sales": 61,
-        "inventory": 323,
+        "inventory": 0,
         "store_sales": {
           "AS83": 3,
           "AS57": 7,
@@ -775,30 +569,7 @@
           "AS61": 1,
           "AS84": 1
         },
-        "store_inventory": {
-          "AS04": 19,
-          "AS10": 12,
-          "AS15": 10,
-          "AS17": 12,
-          "AS34": 8,
-          "AS40": 11,
-          "AS45": 24,
-          "AS57": 26,
-          "AS59": 11,
-          "AS61": 24,
-          "AS66": 8,
-          "AS72": 7,
-          "AS73": 19,
-          "AS83": 8,
-          "AS84": 10,
-          "AS88": 9,
-          "AS89": 18,
-          "AS92": 23,
-          "AS93": 15,
-          "AS96": 13,
-          "AT05": 17,
-          "AT07": 19
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640134004/edf192a2-d497-46b4-8271-6fa57d515fa4.webp"
       }
     ],
@@ -810,7 +581,7 @@
         "category": "上衣",
         "grade": "A",
         "total_sales": 28,
-        "inventory": 215,
+        "inventory": 0,
         "store_sales": {
           "AS37": 2,
           "AS77": 2,
@@ -823,18 +594,7 @@
           "AS71": 1,
           "AS95": 2
         },
-        "store_inventory": {
-          "AS17": 17,
-          "AS37": 13,
-          "AS71": 14,
-          "AS77": 31,
-          "AS79": 26,
-          "AS82": 40,
-          "AS89": 16,
-          "AS92": 19,
-          "AS95": 23,
-          "AT05": 16
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640721016/3e43601a-e370-4a2f-8f01-62726bb0d139.webp"
       },
       {
@@ -844,7 +604,7 @@
         "category": "上衣",
         "grade": "A",
         "total_sales": 8,
-        "inventory": 268,
+        "inventory": 0,
         "store_sales": {
           "AS89": 1,
           "AS95": 3,
@@ -852,18 +612,7 @@
           "AT05": 1,
           "AS82": 1
         },
-        "store_inventory": {
-          "AS17": 22,
-          "AS37": 12,
-          "AS71": 14,
-          "AS77": 37,
-          "AS79": 38,
-          "AS82": 48,
-          "AS89": 21,
-          "AS92": 29,
-          "AS95": 26,
-          "AT05": 21
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640721017/9102e78f-f103-448f-a951-98dcef1401da.webp"
       },
       {
@@ -873,7 +622,7 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 13,
-        "inventory": 195,
+        "inventory": 0,
         "store_sales": {
           "AS79": 2,
           "AS17": 2,
@@ -883,18 +632,7 @@
           "AS95": 3,
           "AT05": 3
         },
-        "store_inventory": {
-          "AS17": 12,
-          "AS37": 10,
-          "AS71": 10,
-          "AS77": 29,
-          "AS79": 27,
-          "AS82": 35,
-          "AS89": 15,
-          "AS92": 23,
-          "AS95": 21,
-          "AT05": 13
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640721018/328b0ec1-f5d5-4f24-a05a-0dc0044c02b5.webp"
       },
       {
@@ -904,7 +642,7 @@
         "category": "外套",
         "grade": "B",
         "total_sales": 18,
-        "inventory": 170,
+        "inventory": 0,
         "store_sales": {
           "AS79": 3,
           "AS95": 1,
@@ -915,18 +653,7 @@
           "AS71": 1,
           "AS77": 1
         },
-        "store_inventory": {
-          "AS17": 14,
-          "AS37": 11,
-          "AS71": 10,
-          "AS77": 27,
-          "AS79": 23,
-          "AS82": 31,
-          "AS89": 9,
-          "AS92": 17,
-          "AS95": 16,
-          "AT05": 12
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640726007/123d6b29-7213-4f96-87e2-59166ec1134c.webp"
       },
       {
@@ -936,7 +663,7 @@
         "category": "洋裝",
         "grade": "B",
         "total_sales": 29,
-        "inventory": 146,
+        "inventory": 0,
         "store_sales": {
           "AS79": 3,
           "AS17": 5,
@@ -948,18 +675,7 @@
           "AS82": 3,
           "AT05": 3
         },
-        "store_inventory": {
-          "AS17": 8,
-          "AS37": 6,
-          "AS71": 11,
-          "AS77": 21,
-          "AS79": 21,
-          "AS82": 26,
-          "AS89": 10,
-          "AS92": 15,
-          "AS95": 17,
-          "AT05": 11
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640724003/ecc1d313-9a23-436c-9fd9-39e740221c55.webp"
       },
       {
@@ -969,7 +685,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 37,
-        "inventory": 205,
+        "inventory": 0,
         "store_sales": {
           "AS79": 4,
           "AS77": 4,
@@ -980,18 +696,7 @@
           "AS37": 1,
           "AS89": 2
         },
-        "store_inventory": {
-          "AS17": 17,
-          "AS37": 9,
-          "AS71": 10,
-          "AS77": 31,
-          "AS79": 31,
-          "AS82": 39,
-          "AS89": 15,
-          "AS92": 21,
-          "AS95": 18,
-          "AT05": 14
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640729014/38915220-3a5d-4509-a8d0-c8e81cf05cef.webp"
       },
       {
@@ -1001,7 +706,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 27,
-        "inventory": 221,
+        "inventory": 0,
         "store_sales": {
           "AS77": 2,
           "AS79": 1,
@@ -1014,18 +719,7 @@
           "AS17": 2,
           "AS37": 2
         },
-        "store_inventory": {
-          "AS17": 16,
-          "AS37": 9,
-          "AS71": 11,
-          "AS77": 32,
-          "AS79": 35,
-          "AS82": 46,
-          "AS89": 13,
-          "AS92": 22,
-          "AS95": 21,
-          "AT05": 16
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640729017/0231a12f-ca88-4963-893c-e0a8282bdc86.webp"
       },
       {
@@ -1035,7 +729,7 @@
         "category": "針織",
         "grade": "B",
         "total_sales": 37,
-        "inventory": 140,
+        "inventory": 0,
         "store_sales": {
           "AS77": 3,
           "AS37": 2,
@@ -1047,18 +741,7 @@
           "AS71": 2,
           "AS89": 3
         },
-        "store_inventory": {
-          "AS17": 10,
-          "AS37": 9,
-          "AS71": 9,
-          "AS77": 22,
-          "AS79": 16,
-          "AS82": 28,
-          "AS89": 10,
-          "AS92": 12,
-          "AS95": 14,
-          "AT05": 10
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640729016/1e6f4b3f-bbe4-49a1-822b-04a1c8080f28.webp"
       },
       {
@@ -1068,7 +751,7 @@
         "category": "褲子",
         "grade": "A",
         "total_sales": 15,
-        "inventory": 171,
+        "inventory": 0,
         "store_sales": {
           "AS71": 2,
           "AS82": 1,
@@ -1079,18 +762,7 @@
           "AS37": 2,
           "AS92": 2
         },
-        "store_inventory": {
-          "AS17": 12,
-          "AS37": 10,
-          "AS71": 10,
-          "AS77": 26,
-          "AS79": 22,
-          "AS82": 32,
-          "AS89": 13,
-          "AS92": 18,
-          "AS95": 17,
-          "AT05": 11
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640723012/6e6fee6d-35d2-4b87-b30d-4b1b12f36f61.webp"
       },
       {
@@ -1100,7 +772,7 @@
         "category": "褲子",
         "grade": "A",
         "total_sales": 20,
-        "inventory": 241,
+        "inventory": 0,
         "store_sales": {
           "AS89": 1,
           "AS95": 7,
@@ -1111,18 +783,7 @@
           "AS37": 3,
           "AT05": 3
         },
-        "store_inventory": {
-          "AS17": 19,
-          "AS37": 9,
-          "AS71": 11,
-          "AS77": 36,
-          "AS79": 36,
-          "AS82": 46,
-          "AS89": 18,
-          "AS92": 27,
-          "AS95": 21,
-          "AT05": 18
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640723011/88aa7b7a-8381-46e0-a5b7-092a044a4d83.webp"
       }
     ],
@@ -1134,21 +795,12 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 5,
-        "inventory": 287,
+        "inventory": 0,
         "store_sales": {
           "AS84": 3,
           "AT12": 2
         },
-        "store_inventory": {
-          "AS62": 49,
-          "AS70": 37,
-          "AS72": 22,
-          "AS84": 20,
-          "AT10": 38,
-          "AT11": 41,
-          "AT12": 41,
-          "AT14": 39
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640221012/b456ac48-f28d-428f-b19b-8bffcae20ac2.webp"
       },
       {
@@ -1158,7 +810,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 31,
-        "inventory": 394,
+        "inventory": 0,
         "store_sales": {
           "AS84": 2,
           "AT10": 10,
@@ -1168,16 +820,7 @@
           "AS70": 3,
           "AT11": 3
         },
-        "store_inventory": {
-          "AS62": 64,
-          "AS70": 51,
-          "AS72": 31,
-          "AS84": 30,
-          "AT10": 47,
-          "AT11": 59,
-          "AT12": 55,
-          "AT14": 57
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640229009/1beb6e64-53b5-4f91-bde0-4e4e8f1cba3e.webp"
       },
       {
@@ -1187,23 +830,14 @@
         "category": "針織",
         "grade": "B",
         "total_sales": 9,
-        "inventory": 422,
+        "inventory": 0,
         "store_sales": {
           "AT10": 2,
           "AT12": 5,
           "AS62": 1,
           "AS84": 1
         },
-        "store_inventory": {
-          "AS62": 72,
-          "AS70": 53,
-          "AS72": 32,
-          "AS84": 31,
-          "AT10": 58,
-          "AT11": 61,
-          "AT12": 55,
-          "AT14": 60
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640229010/ef9d699c-2a1d-450c-bfff-987f00b9edc3.webp"
       }
     ],
@@ -1227,7 +861,7 @@
         "category": "配件",
         "grade": "A",
         "total_sales": 26,
-        "inventory": 182,
+        "inventory": 0,
         "store_sales": {
           "AS62": 2,
           "AS84": 2,
@@ -1237,16 +871,7 @@
           "AT14": 1,
           "AS70": 3
         },
-        "store_inventory": {
-          "AS62": 32,
-          "AS70": 22,
-          "AS72": 13,
-          "AS84": 11,
-          "AT10": 19,
-          "AT11": 30,
-          "AT12": 28,
-          "AT14": 27
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640225031/b9a18133-00e5-4171-a49f-32888bf422ad.webp"
       },
       {
@@ -1256,23 +881,14 @@
         "category": "配件",
         "grade": "A",
         "total_sales": 5,
-        "inventory": 195,
+        "inventory": 0,
         "store_sales": {
           "AT12": 1,
           "AT11": 2,
           "AS84": 1,
           "AT14": 1
         },
-        "store_inventory": {
-          "AS62": 34,
-          "AS70": 24,
-          "AS72": 12,
-          "AS84": 11,
-          "AT10": 31,
-          "AT11": 29,
-          "AT12": 29,
-          "AT14": 25
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640225032/6101a247-960b-4a4a-a20c-5b4306606283.webp"
       },
       {
@@ -1282,21 +898,12 @@
         "category": "配件",
         "grade": "B",
         "total_sales": 3,
-        "inventory": 127,
+        "inventory": 0,
         "store_sales": {
           "AS84": 2,
           "AT12": 1
         },
-        "store_inventory": {
-          "AS62": 19,
-          "AS70": 16,
-          "AS72": 10,
-          "AS84": 8,
-          "AT10": 19,
-          "AT11": 20,
-          "AT12": 18,
-          "AT14": 17
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640225033/d3c2b05c-a96c-4c22-8d6e-f50bc0211549.webp"
       },
       {
@@ -1306,7 +913,7 @@
         "category": "配件",
         "grade": "B",
         "total_sales": 15,
-        "inventory": 431,
+        "inventory": 0,
         "store_sales": {
           "AT11": 5,
           "AS62": 2,
@@ -1315,16 +922,7 @@
           "AT14": 1,
           "AS70": 2
         },
-        "store_inventory": {
-          "AS62": 68,
-          "AS70": 52,
-          "AS72": 30,
-          "AS84": 30,
-          "AT10": 66,
-          "AT11": 61,
-          "AT12": 64,
-          "AT14": 60
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640225035/fc5098cf-7c76-4e84-91a4-17ee65dbb906.webp"
       }
     ],
@@ -1336,7 +934,7 @@
         "category": "上衣",
         "grade": "衝",
         "total_sales": 290,
-        "inventory": 482,
+        "inventory": 0,
         "store_sales": {
           "AS05": 6,
           "AS15": 8,
@@ -1368,37 +966,7 @@
           "AS71": 2,
           "AS10": 2
         },
-        "store_inventory": {
-          "AS05": 24,
-          "AS10": 20,
-          "AS15": 10,
-          "AS24": 31,
-          "AS25": 15,
-          "AS34": 14,
-          "AS35": 20,
-          "AS37": 14,
-          "AS38": 23,
-          "AS40": 17,
-          "AS45": 27,
-          "AS46": 21,
-          "AS59": 10,
-          "AS61": 11,
-          "AS66": 11,
-          "AS69": 22,
-          "AS71": 16,
-          "AS72": 8,
-          "AS73": 18,
-          "AS81": 22,
-          "AS83": 9,
-          "AS84": 17,
-          "AS88": 12,
-          "AS89": 22,
-          "AS92": 14,
-          "AS93": 12,
-          "AS95": 12,
-          "AT02": 17,
-          "AT07": 13
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641821018/52c078c6-b02e-49f1-a1a0-ac2d0ba5fe76.webp"
       },
       {
@@ -1408,7 +976,7 @@
         "category": "洋裝",
         "grade": "A",
         "total_sales": 41,
-        "inventory": 661,
+        "inventory": 0,
         "store_sales": {
           "AS24": 6,
           "AS34": 4,
@@ -1431,37 +999,7 @@
           "AS15": 1,
           "AS66": 2
         },
-        "store_inventory": {
-          "AS05": 28,
-          "AS10": 18,
-          "AS15": 11,
-          "AS24": 44,
-          "AS25": 17,
-          "AS34": 8,
-          "AS35": 40,
-          "AS37": 12,
-          "AS38": 27,
-          "AS40": 28,
-          "AS45": 41,
-          "AS46": 45,
-          "AS59": 15,
-          "AS61": 18,
-          "AS66": 15,
-          "AS69": 25,
-          "AS71": 12,
-          "AS72": 10,
-          "AS73": 27,
-          "AS81": 37,
-          "AS83": 17,
-          "AS84": 17,
-          "AS88": 11,
-          "AS89": 27,
-          "AS92": 27,
-          "AS93": 14,
-          "AS95": 16,
-          "AT02": 27,
-          "AT07": 27
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641824005/02c32057-0f4c-40e1-afbb-54b65a8eee97.webp"
       },
       {
@@ -1471,7 +1009,7 @@
         "category": "洋裝",
         "grade": "D",
         "total_sales": 41,
-        "inventory": 462,
+        "inventory": 0,
         "store_sales": {
           "AS05": 2,
           "AS35": 7,
@@ -1486,26 +1024,7 @@
           "AS38": 1,
           "AS81": 2
         },
-        "store_inventory": {
-          "AS05": 25,
-          "AS24": 44,
-          "AS25": 2,
-          "AS35": 35,
-          "AS38": 26,
-          "AS40": 27,
-          "AS45": 32,
-          "AS46": 40,
-          "AS59": 17,
-          "AS69": 24,
-          "AS73": 25,
-          "AS81": 36,
-          "AS88": 13,
-          "AS89": 24,
-          "AS92": 22,
-          "AS95": 17,
-          "AT02": 26,
-          "AT07": 27
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641824004/0a9b0825-cb0b-4917-8f27-29d279e2e6df.webp"
       },
       {
@@ -1515,7 +1034,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 109,
-        "inventory": 435,
+        "inventory": 0,
         "store_sales": {
           "AS05": 3,
           "AS24": 11,
@@ -1544,37 +1063,7 @@
           "AT07": 2,
           "AS83": 1
         },
-        "store_inventory": {
-          "AS05": 18,
-          "AS10": 13,
-          "AS15": 8,
-          "AS24": 30,
-          "AS25": 10,
-          "AS34": 9,
-          "AS35": 14,
-          "AS37": 6,
-          "AS38": 17,
-          "AS40": 15,
-          "AS45": 31,
-          "AS46": 33,
-          "AS59": 11,
-          "AS61": 11,
-          "AS66": 7,
-          "AS69": 20,
-          "AS71": 11,
-          "AS72": 8,
-          "AS73": 21,
-          "AS81": 26,
-          "AS83": 12,
-          "AS84": 11,
-          "AS88": 9,
-          "AS89": 15,
-          "AS92": 19,
-          "AS93": 10,
-          "AS95": 4,
-          "AT02": 17,
-          "AT07": 19
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641829019/d114e851-ba38-460c-9ab9-7af87286831c.webp"
       },
       {
@@ -1584,7 +1073,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 42,
-        "inventory": 641,
+        "inventory": 0,
         "store_sales": {
           "AS05": 1,
           "AS24": 5,
@@ -1604,37 +1093,7 @@
           "AS92": 2,
           "AS88": 1
         },
-        "store_inventory": {
-          "AS05": 25,
-          "AS10": 17,
-          "AS15": 13,
-          "AS24": 45,
-          "AS25": 17,
-          "AS34": 11,
-          "AS35": 37,
-          "AS37": 13,
-          "AS38": 26,
-          "AS40": 26,
-          "AS45": 43,
-          "AS46": 44,
-          "AS59": 17,
-          "AS61": 14,
-          "AS66": 12,
-          "AS69": 26,
-          "AS71": 13,
-          "AS72": 12,
-          "AS73": 25,
-          "AS81": 35,
-          "AS83": 15,
-          "AS84": 16,
-          "AS88": 12,
-          "AS89": 26,
-          "AS92": 24,
-          "AS93": 11,
-          "AS95": 14,
-          "AT02": 26,
-          "AT07": 26
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641829017/5cb31fb8-b3b4-4733-80b6-60c807d116b8.webp"
       },
       {
@@ -1644,7 +1103,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 58,
-        "inventory": 625,
+        "inventory": 0,
         "store_sales": {
           "AS35": 15,
           "AS81": 5,
@@ -1667,37 +1126,7 @@
           "AS59": 1,
           "AS61": 1
         },
-        "store_inventory": {
-          "AS05": 25,
-          "AS10": 17,
-          "AS15": 11,
-          "AS24": 44,
-          "AS25": 16,
-          "AS34": 9,
-          "AS35": 28,
-          "AS37": 11,
-          "AS38": 26,
-          "AS40": 23,
-          "AS45": 43,
-          "AS46": 45,
-          "AS59": 16,
-          "AS61": 16,
-          "AS66": 17,
-          "AS69": 25,
-          "AS71": 8,
-          "AS72": 11,
-          "AS73": 25,
-          "AS81": 33,
-          "AS83": 16,
-          "AS84": 15,
-          "AS88": 11,
-          "AS89": 23,
-          "AS92": 27,
-          "AS93": 16,
-          "AS95": 14,
-          "AT02": 27,
-          "AT07": 27
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641829018/daaea262-e02e-4082-816d-ac4b38ce3f36.webp"
       },
       {
@@ -1707,7 +1136,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 126,
-        "inventory": 331,
+        "inventory": 0,
         "store_sales": {
           "AS24": 5,
           "AS35": 9,
@@ -1739,37 +1168,7 @@
           "AS88": 2,
           "AT02": 2
         },
-        "store_inventory": {
-          "AS05": 14,
-          "AS10": 13,
-          "AS15": 5,
-          "AS24": 25,
-          "AS25": 10,
-          "AS34": 7,
-          "AS35": 17,
-          "AS37": 6,
-          "AS38": 10,
-          "AS40": 8,
-          "AS45": 21,
-          "AS46": 20,
-          "AS59": 7,
-          "AS61": 8,
-          "AS66": 4,
-          "AS69": 14,
-          "AS71": 7,
-          "AS72": 4,
-          "AS73": 13,
-          "AS81": 19,
-          "AS83": 10,
-          "AS84": 11,
-          "AS88": 6,
-          "AS89": 14,
-          "AS92": 14,
-          "AS93": 7,
-          "AS95": 8,
-          "AT02": 16,
-          "AT07": 13
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641829027/7306e083-bbf5-4ac6-9f18-08c4f5dd1396.webp"
       },
       {
@@ -1779,7 +1178,7 @@
         "category": "針織",
         "grade": "D",
         "total_sales": 33,
-        "inventory": 479,
+        "inventory": 0,
         "store_sales": {
           "AS24": 4,
           "AS35": 3,
@@ -1793,25 +1192,7 @@
           "AS95": 1,
           "AT07": 1
         },
-        "store_inventory": {
-          "AS05": 28,
-          "AS24": 43,
-          "AS35": 39,
-          "AS38": 29,
-          "AS40": 24,
-          "AS45": 34,
-          "AS46": 44,
-          "AS59": 16,
-          "AS69": 27,
-          "AS73": 28,
-          "AS81": 39,
-          "AS88": 15,
-          "AS89": 24,
-          "AS92": 23,
-          "AS95": 17,
-          "AT02": 25,
-          "AT07": 24
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641829021/676dcc4f-bfc4-4b78-b299-0bc75dc2b91d.webp"
       },
       {
@@ -1821,7 +1202,7 @@
         "category": "裙子",
         "grade": "A",
         "total_sales": 103,
-        "inventory": 648,
+        "inventory": 0,
         "store_sales": {
           "AS46": 5,
           "AS24": 4,
@@ -1851,37 +1232,7 @@
           "AS66": 2,
           "AS83": 1
         },
-        "store_inventory": {
-          "AS05": 29,
-          "AS10": 18,
-          "AS15": 11,
-          "AS24": 51,
-          "AS25": 15,
-          "AS34": 12,
-          "AS35": 35,
-          "AS37": 8,
-          "AS38": 21,
-          "AS40": 28,
-          "AS45": 44,
-          "AS46": 44,
-          "AS59": 19,
-          "AS61": 16,
-          "AS66": 17,
-          "AS69": 19,
-          "AS71": 11,
-          "AS72": 8,
-          "AS73": 25,
-          "AS81": 33,
-          "AS83": 18,
-          "AS84": 19,
-          "AS88": 12,
-          "AS89": 25,
-          "AS92": 26,
-          "AS93": 19,
-          "AS95": 14,
-          "AT02": 26,
-          "AT07": 25
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641822007/a124baa1-6ed6-43e8-ab93-2908a9417f59.webp"
       },
       {
@@ -1891,7 +1242,7 @@
         "category": "褲子",
         "grade": "衝",
         "total_sales": 71,
-        "inventory": 745,
+        "inventory": 0,
         "store_sales": {
           "AS83": 4,
           "AS24": 8,
@@ -1912,37 +1263,7 @@
           "AS84": 3,
           "AS92": 2
         },
-        "store_inventory": {
-          "AS05": 31,
-          "AS10": 20,
-          "AS15": 16,
-          "AS24": 53,
-          "AS25": 20,
-          "AS34": 14,
-          "AS35": 40,
-          "AS37": 16,
-          "AS38": 30,
-          "AS40": 31,
-          "AS45": 43,
-          "AS46": 50,
-          "AS59": 19,
-          "AS61": 16,
-          "AS66": 17,
-          "AS69": 27,
-          "AS71": 16,
-          "AS72": 11,
-          "AS73": 29,
-          "AS81": 43,
-          "AS83": 15,
-          "AS84": 17,
-          "AS88": 16,
-          "AS89": 26,
-          "AS92": 29,
-          "AS93": 20,
-          "AS95": 18,
-          "AT02": 31,
-          "AT07": 31
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641823007/3d344079-1917-42cc-901c-f411f214fecf.webp"
       },
       {
@@ -1952,7 +1273,7 @@
         "category": "褲子",
         "grade": "B",
         "total_sales": 81,
-        "inventory": 450,
+        "inventory": 0,
         "store_sales": {
           "AS24": 4,
           "AS34": 3,
@@ -1979,37 +1300,7 @@
           "AS93": 2,
           "AS71": 1
         },
-        "store_inventory": {
-          "AS05": 20,
-          "AS10": 14,
-          "AS15": 9,
-          "AS24": 32,
-          "AS25": 13,
-          "AS34": 8,
-          "AS35": 24,
-          "AS37": 11,
-          "AS38": 14,
-          "AS40": 14,
-          "AS45": 28,
-          "AS46": 30,
-          "AS59": 11,
-          "AS61": 11,
-          "AS66": 13,
-          "AS69": 19,
-          "AS71": 10,
-          "AS72": 4,
-          "AS73": 14,
-          "AS81": 22,
-          "AS83": 14,
-          "AS84": 10,
-          "AS88": 9,
-          "AS89": 20,
-          "AS92": 17,
-          "AS93": 12,
-          "AS95": 10,
-          "AT02": 19,
-          "AT07": 18
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2641823006/10a7a051-3d29-41dc-a40f-1d34c099ea90.webp"
       }
     ],
@@ -2021,7 +1312,7 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 42,
-        "inventory": 251,
+        "inventory": 0,
         "store_sales": {
           "AS07": 6,
           "AS29": 6,
@@ -2033,19 +1324,7 @@
           "AS86": 6,
           "AT04": 1
         },
-        "store_inventory": {
-          "AS07": 30,
-          "AS12": 27,
-          "AS29": 17,
-          "AS44": 20,
-          "AS49": 29,
-          "AS64": 39,
-          "AS68": 17,
-          "AS85": 13,
-          "AS86": 23,
-          "AS97": 18,
-          "AT04": 18
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640821025/ab55c535-19ee-47ed-b582-a1cc2eb87b1d.webp"
       },
       {
@@ -2055,7 +1334,7 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 22,
-        "inventory": 265,
+        "inventory": 0,
         "store_sales": {
           "AS12": 4,
           "AS86": 1,
@@ -2067,19 +1346,7 @@
           "AS68": 1,
           "AS29": 1
         },
-        "store_inventory": {
-          "AS07": 33,
-          "AS12": 25,
-          "AS29": 21,
-          "AS44": 22,
-          "AS49": 28,
-          "AS64": 47,
-          "AS68": 17,
-          "AS85": 11,
-          "AS86": 27,
-          "AS97": 16,
-          "AT04": 18
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640821028/868a5b36-8c08-4c60-995e-01f8339f67f2.webp"
       },
       {
@@ -2089,26 +1356,14 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 5,
-        "inventory": 206,
+        "inventory": 0,
         "store_sales": {
           "AS49": 1,
           "AS68": 1,
           "AS44": 1,
           "AS86": 2
         },
-        "store_inventory": {
-          "AS07": 26,
-          "AS12": 22,
-          "AS29": 17,
-          "AS44": 16,
-          "AS49": 20,
-          "AS64": 35,
-          "AS68": 12,
-          "AS85": 13,
-          "AS86": 17,
-          "AS97": 15,
-          "AT04": 13
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640821026/75822e51-4d3d-458e-ab9f-ac7d46a3b066.webp"
       },
       {
@@ -2118,7 +1373,7 @@
         "category": "上衣",
         "grade": "C",
         "total_sales": 11,
-        "inventory": 65,
+        "inventory": 0,
         "store_sales": {
           "AS64": 1,
           "AS49": 3,
@@ -2126,13 +1381,7 @@
           "AS12": 2,
           "AS86": 1
         },
-        "store_inventory": {
-          "AS07": 12,
-          "AS12": 11,
-          "AS49": 9,
-          "AS64": 23,
-          "AS86": 10
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640821027/71816b9f-b87e-4ae3-8d63-53b57cf2f3c1.webp"
       },
       {
@@ -2142,7 +1391,7 @@
         "category": "外套",
         "grade": "D",
         "total_sales": 14,
-        "inventory": 150,
+        "inventory": 0,
         "store_sales": {
           "AS29": 4,
           "AS64": 4,
@@ -2152,19 +1401,7 @@
           "AS07": 1,
           "AT04": 1
         },
-        "store_inventory": {
-          "AS07": 19,
-          "AS12": 15,
-          "AS29": 8,
-          "AS44": 12,
-          "AS49": 16,
-          "AS64": 26,
-          "AS68": 10,
-          "AS85": 10,
-          "AS86": 14,
-          "AS97": 11,
-          "AT04": 9
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640826009/959130c4-f71a-443f-a122-3252a772b366.webp"
       },
       {
@@ -2174,7 +1411,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 30,
-        "inventory": 267,
+        "inventory": 0,
         "store_sales": {
           "AS12": 5,
           "AS44": 5,
@@ -2186,19 +1423,7 @@
           "AT04": 1,
           "AS86": 4
         },
-        "store_inventory": {
-          "AS07": 33,
-          "AS12": 24,
-          "AS29": 22,
-          "AS44": 17,
-          "AS49": 25,
-          "AS64": 47,
-          "AS68": 18,
-          "AS85": 17,
-          "AS86": 25,
-          "AS97": 22,
-          "AT04": 17
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640829014/d6aabd21-06e2-4076-8cb3-2a98ec78d675.webp"
       },
       {
@@ -2208,7 +1433,7 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 13,
-        "inventory": 282,
+        "inventory": 0,
         "store_sales": {
           "AS86": 2,
           "AS29": 1,
@@ -2217,19 +1442,7 @@
           "AS85": 1,
           "AS97": 1
         },
-        "store_inventory": {
-          "AS07": 37,
-          "AS12": 30,
-          "AS29": 20,
-          "AS44": 19,
-          "AS49": 30,
-          "AS64": 48,
-          "AS68": 17,
-          "AS85": 16,
-          "AS86": 28,
-          "AS97": 20,
-          "AT04": 17
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640829013/809233e9-ee77-48e4-903b-12a0c4bdd17f.webp"
       },
       {
@@ -2239,26 +1452,14 @@
         "category": "針織",
         "grade": "A",
         "total_sales": 8,
-        "inventory": 156,
+        "inventory": 0,
         "store_sales": {
           "AS29": 2,
           "AS68": 4,
           "AS85": 1,
           "AS86": 1
         },
-        "store_inventory": {
-          "AS07": 20,
-          "AS12": 16,
-          "AS29": 10,
-          "AS44": 12,
-          "AS49": 16,
-          "AS64": 30,
-          "AS68": 6,
-          "AS85": 9,
-          "AS86": 15,
-          "AS97": 12,
-          "AT04": 10
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640829015/1be6b726-a2ec-4150-8f36-3700f539d246.webp"
       },
       {
@@ -2268,7 +1469,7 @@
         "category": "裙子",
         "grade": "B",
         "total_sales": 32,
-        "inventory": 261,
+        "inventory": 0,
         "store_sales": {
           "AS07": 6,
           "AS29": 7,
@@ -2280,19 +1481,7 @@
           "AS85": 3,
           "AS97": 1
         },
-        "store_inventory": {
-          "AS07": 30,
-          "AS12": 27,
-          "AS29": 15,
-          "AS44": 20,
-          "AS49": 25,
-          "AS64": 47,
-          "AS68": 18,
-          "AS85": 15,
-          "AS86": 29,
-          "AS97": 20,
-          "AT04": 15
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640822006/aff5dd6c-cf02-40ee-8e1c-0b56f72f6aa6.webp"
       },
       {
@@ -2302,7 +1491,7 @@
         "category": "褲子",
         "grade": "B",
         "total_sales": 23,
-        "inventory": 227,
+        "inventory": 0,
         "store_sales": {
           "AS29": 1,
           "AS44": 1,
@@ -2313,19 +1502,7 @@
           "AS86": 3,
           "AS12": 1
         },
-        "store_inventory": {
-          "AS07": 33,
-          "AS12": 22,
-          "AS29": 17,
-          "AS44": 16,
-          "AS49": 23,
-          "AS64": 47,
-          "AS68": 14,
-          "AS85": 8,
-          "AS86": 20,
-          "AS97": 12,
-          "AT04": 15
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640823005/44fd1192-ca99-4137-9bbf-49f50cc09d2e.webp"
       }
     ],
@@ -2337,7 +1514,7 @@
         "category": "上衣",
         "grade": "B",
         "total_sales": 10,
-        "inventory": 223,
+        "inventory": 0,
         "store_sales": {
           "AT12": 2,
           "AS84": 3,
@@ -2345,16 +1522,7 @@
           "AS72": 1,
           "AT11": 2
         },
-        "store_inventory": {
-          "AS62": 36,
-          "AS70": 28,
-          "AS72": 17,
-          "AS84": 14,
-          "AT10": 33,
-          "AT11": 31,
-          "AT12": 32,
-          "AT14": 32
-        },
+        "store_inventory": {},
         "image_url": "https://images.airspaceonline.com/photo/2640221013/4b633c0e-f9e5-4869-a4ea-b3f6b67788cc.webp"
       }
     ],
@@ -2366,15 +1534,11 @@
         "category": "配件",
         "grade": "",
         "total_sales": 2,
-        "inventory": 18,
+        "inventory": 0,
         "store_sales": {
           "AS92": 2
         },
-        "store_inventory": {
-          "AS45": 7,
-          "AS89": 6,
-          "AS92": 5
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125007",
@@ -2383,17 +1547,13 @@
         "category": "配件",
         "grade": "",
         "total_sales": 8,
-        "inventory": 64,
+        "inventory": 0,
         "store_sales": {
           "AS89": 4,
           "AS92": 3,
           "AS45": 1
         },
-        "store_inventory": {
-          "AS45": 23,
-          "AS89": 20,
-          "AS92": 21
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125008",
@@ -2402,15 +1562,11 @@
         "category": "配件",
         "grade": "",
         "total_sales": 1,
-        "inventory": 35,
+        "inventory": 0,
         "store_sales": {
           "AS92": 1
         },
-        "store_inventory": {
-          "AS45": 12,
-          "AS89": 12,
-          "AS92": 11
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125001",
@@ -2419,16 +1575,12 @@
         "category": "配件",
         "grade": "",
         "total_sales": 7,
-        "inventory": 73,
+        "inventory": 0,
         "store_sales": {
           "AS92": 5,
           "AS45": 2
         },
-        "store_inventory": {
-          "AS45": 26,
-          "AS89": 26,
-          "AS92": 21
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125004",
@@ -2437,17 +1589,13 @@
         "category": "配件",
         "grade": "",
         "total_sales": 11,
-        "inventory": 69,
+        "inventory": 0,
         "store_sales": {
           "AS92": 4,
           "AS45": 6,
           "AS89": 1
         },
-        "store_inventory": {
-          "AS45": 22,
-          "AS89": 25,
-          "AS92": 22
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125006",
@@ -2456,13 +1604,9 @@
         "category": "配件",
         "grade": "",
         "total_sales": 0,
-        "inventory": 79,
+        "inventory": 0,
         "store_sales": {},
-        "store_inventory": {
-          "AS45": 27,
-          "AS89": 26,
-          "AS92": 26
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125003",
@@ -2471,13 +1615,9 @@
         "category": "配件",
         "grade": "",
         "total_sales": 0,
-        "inventory": 39,
+        "inventory": 0,
         "store_sales": {},
-        "store_inventory": {
-          "AS45": 13,
-          "AS89": 13,
-          "AS92": 13
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125002",
@@ -2486,13 +1626,9 @@
         "category": "配件",
         "grade": "",
         "total_sales": 0,
-        "inventory": 39,
+        "inventory": 0,
         "store_sales": {},
-        "store_inventory": {
-          "AS45": 13,
-          "AS89": 13,
-          "AS92": 13
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125024",
@@ -2501,12 +1637,9 @@
         "category": "配件",
         "grade": "",
         "total_sales": 0,
-        "inventory": 11,
+        "inventory": 0,
         "store_sales": {},
-        "store_inventory": {
-          "AS49": 5,
-          "AS92": 6
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125009",
@@ -2515,17 +1648,13 @@
         "category": "配件",
         "grade": "",
         "total_sales": 8,
-        "inventory": 92,
+        "inventory": 0,
         "store_sales": {
           "AS45": 5,
           "AS89": 2,
           "AS92": 1
         },
-        "store_inventory": {
-          "AS45": 29,
-          "AS89": 31,
-          "AS92": 32
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125010",
@@ -2534,17 +1663,13 @@
         "category": "配件",
         "grade": "",
         "total_sales": 12,
-        "inventory": 88,
+        "inventory": 0,
         "store_sales": {
           "AS92": 6,
           "AS45": 3,
           "AS89": 3
         },
-        "store_inventory": {
-          "AS45": 31,
-          "AS89": 30,
-          "AS92": 27
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125011",
@@ -2553,16 +1678,12 @@
         "category": "配件",
         "grade": "",
         "total_sales": 5,
-        "inventory": 45,
+        "inventory": 0,
         "store_sales": {
           "AS89": 3,
           "AS92": 2
         },
-        "store_inventory": {
-          "AS45": 17,
-          "AS89": 13,
-          "AS92": 15
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125025",
@@ -2571,14 +1692,11 @@
         "category": "配件",
         "grade": "",
         "total_sales": 1,
-        "inventory": 11,
+        "inventory": 0,
         "store_sales": {
           "AS92": 1
         },
-        "store_inventory": {
-          "AS49": 6,
-          "AS92": 5
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125026",
@@ -2587,14 +1705,11 @@
         "category": "配件",
         "grade": "",
         "total_sales": 2,
-        "inventory": 10,
+        "inventory": 0,
         "store_sales": {
           "AS92": 2
         },
-        "store_inventory": {
-          "AS49": 6,
-          "AS92": 4
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125027",
@@ -2603,12 +1718,9 @@
         "category": "配件",
         "grade": "",
         "total_sales": 0,
-        "inventory": 6,
+        "inventory": 0,
         "store_sales": {},
-        "store_inventory": {
-          "AS49": 3,
-          "AS92": 3
-        }
+        "store_inventory": {}
       },
       {
         "product_id": "2640125028",
@@ -2617,12 +1729,9 @@
         "category": "配件",
         "grade": "",
         "total_sales": 0,
-        "inventory": 6,
+        "inventory": 0,
         "store_sales": {},
-        "store_inventory": {
-          "AS49": 3,
-          "AS92": 3
-        }
+        "store_inventory": {}
       }
     ]
   }

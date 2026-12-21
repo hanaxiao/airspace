@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AIR SPACE｜新品排行更新工具</title>
+<title>AIR SPACE｜週報更新工具</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -69,7 +69,7 @@ body{font-family:-apple-system,"Noto Sans TC",sans-serif;background:#f0f0f2;colo
 <body>
 
 <div class="header">
-  <h1>🔄 AIR SPACE 新品排行更新工具</h1>
+  <h1>🔄 AIR SPACE 週報更新工具</h1>
   <div class="header-sub">上傳三個 Excel 後按更新，約 1-2 分鐘內網頁自動更新</div>
 </div>
 
@@ -296,7 +296,7 @@ async function runUpdate(){
     let salesRows = XLSX.utils.sheet_to_json(wsSales,{defval:''});
     const sCols = Object.keys(salesRows[0]||{});
     const storeCol = ['倉庫編號','購買當下','門市代碼','門市編號','購買門市','銷售門市','店號'].find(c=>sCols.includes(c));
-    const qtyCol   = ['出貨數量','銷售數量','數量','訂單數量'].find(c=>sCols.includes(c));
+    const qtyCol   = ['訂單數量','銷售數量','數量','出貨數量'].find(c=>sCols.includes(c));
     if(!storeCol||!qtyCol) throw new Error(`找不到欄位｜門市=${storeCol||'？'} 數量=${qtyCol||'？'}`);
     if(sCols.includes('品別'))    salesRows=salesRows.filter(r=>String(r['品別']).trim()==='正品');
     if(sCols.includes('訂單來源')) salesRows=salesRows.filter(r=>String(r['訂單來源']).trim()==='門市');

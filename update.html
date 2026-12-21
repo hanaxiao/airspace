@@ -298,7 +298,7 @@ async function runUpdate(){
     const storeCol = ['倉庫編號','購買當下','門市代碼','門市編號','購買門市','銷售門市','店號'].find(c=>sCols.includes(c));
     const qtyCol   = ['訂單數量','銷售數量','數量','出貨數量'].find(c=>sCols.includes(c));
     if(!storeCol||!qtyCol) throw new Error(`找不到欄位｜門市=${storeCol||'？'} 數量=${qtyCol||'？'}`);
-    if(sCols.includes('品別'))    salesRows=salesRows.filter(r=>String(r['品別']).trim()==='正品');
+    if(sCols.includes('品別'))    salesRows=salesRows.filter(r=>{const v=String(r['品別']||'').trim();return !v||v==='正品';});
     if(sCols.includes('訂單來源')) salesRows=salesRows.filter(r=>String(r['訂單來源']).trim()==='門市');
     salesRows=salesRows.filter(r=>/^(AS|AT)\d+$/.test(String(r[storeCol]||'').trim()));
     const storeSales={};

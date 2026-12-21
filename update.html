@@ -313,6 +313,11 @@ async function runUpdate(){
     const totSalesMap={};
     Object.entries(storeSales).forEach(([p,sv])=>totSalesMap[p]=Object.values(sv).reduce((a,b)=>a+b,0));
     log(`✅ 銷售：${Object.keys(storeSales).length} 款有記錄`,'l-ok');
+    // 🔍 Debug EB20625Q
+    const _dbgAll=XLSX.utils.sheet_to_json(wbSales.Sheets[wbSales.SheetNames[0]],{defval:''});
+    const _dbgRows=_dbgAll.filter(r=>String(r['商品編號']||'').trim().split('.')[0]==='2641821019');
+    log(`🔍 EB20625Q 原始筆數：${_dbgRows.length}，過濾後：${salesRows.filter(r=>String(r['商品編號']||'').trim().split('.')[0]==='2641821019').length}`,'l-warn');
+    if(_dbgRows.length>0){const r=_dbgRows[0];log(`  第一筆→ 品別:[${r['品別']}] 門市:[${r[storeCol]}] ${qtyCol}:[${r[qtyCol]}]`,'l-warn');}
 
     // ── 庫存 ──
     log('🏪 處理庫存...','l-info');
